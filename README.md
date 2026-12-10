@@ -1,11 +1,29 @@
-<div align="center">
+# Funngro Website Revamp
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A responsive, accessible, SEO-ready two-page website redesign for **Funngro**—a platform connecting students and young Teenlancers (ages 14–25) with real-world project opportunities.
 
-  <h1>Built with AI Studio</h2>
+## Routes
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **`/` (Home):** Introduces Funngro's value proposition, verified platform details, project categories, student benefits, journey preview, and featured FAQs.
+- **`/how-it-works` (How It Works):** Explains the 5-step Teenlancer journey, filterable project categories with clearly labelled illustrative examples, skills developed, safety & guardian guidance, full FAQ, and verified official registration/app links.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- **React 19 + TypeScript + Vite**
+- **Tailwind CSS v4** with semantic CSS design tokens
+- **Lucide React** icons
+- **Motion (`motion/react`)** with `prefers-reduced-motion` support
+
+## Development & Build
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run lint
+```
+
+## SEO & Deployment
+
+- Route-specific `<title>`, `<meta name="description">`, Open Graph, Twitter cards, and canonical URLs managed on route transitions.
+- Includes `public/robots.txt`, `public/sitemap.xml`, `public/favicon.svg`, and `vercel.json` SPA rewrites so direct navigation and refresh on `/how-it-works` resolve cleanly.

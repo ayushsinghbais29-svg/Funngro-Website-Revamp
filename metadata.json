@@ -1,0 +1,6 @@
+{
+  "name": "Funngro — Teenlancer Platform Revamp",
+  "description": "A responsive, accessible two-page website redesign for Funngro connecting students and Teenlancers with real-world project opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
